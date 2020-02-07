@@ -7,6 +7,11 @@
 * * Currently touchsrceen is only supported with one finger. 
 * * Support for multitouch should be made in a way where zooming and scrolling view is still possible.
 
+* CasparCG support
+* * Implementation has been made for Sisyfos V2
+* * Has not been tested
+* * Probably need a couple of days before ready for on-air
+
 * Lawo support
 * * Update the initial Lawo protocol
 * * implement support for slower protocol. (It's already implemented but only as a CONST setting in code)
