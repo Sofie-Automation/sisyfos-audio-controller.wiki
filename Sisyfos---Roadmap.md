@@ -1,4 +1,3 @@
-# Sisyfos Audio Controller Docs
 ### Roadmap
 
 #### This roadmap is not timebases, as that depends on the amount of contributor time.
