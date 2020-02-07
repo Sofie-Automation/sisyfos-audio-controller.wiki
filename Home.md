@@ -1,7 +1,7 @@
 # Sisyfos Audio Controller Docs
 
-### Status of project:
-Mixers:
+### Status of project
+#### Mixers:
 * Midas M32/Behringer X32 (Released)
 * * Fader
 * * Metering
