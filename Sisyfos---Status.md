@@ -4,11 +4,20 @@
 * * Fader
 * * Metering
 * * Eq, Dyn, Aux, Delay
+* * Gain reduction meter
 * * Mute
 * * Cue Next
 * SSL System T (In daily production)
 * * Fader
 * * Mute
+* Studer Vista series (Fully tested but not in production)
+* * Fader
+* * Aux
+* * Mute
+* * Cue Next
+* Studer On-Air 3000 (Premilinary, only tested on Emulator)
+* * Fader - only FROM Sisyfos to Onair
+* * As the protocol is near to the Vista Series it should be fairly simple to implement it fully
 * Yamaha QL1 (pre-release stable)
 * * Fader
 * * Mute
@@ -25,17 +34,18 @@
 * * Fader
 * * PFL
 * * Metering
-* * Not tested in latest version, but in production in version 1
-* Behringer XR-series (pre-release)
+* Behringer XR-series
 * * Fader
 * * Metering
-* * Not tested in latest release
+* * Eq, Dyn, Aux
+* * Gain reduction meter
+* * Mute
+* * Cue Next
 * Lawo Relay VRX4 (proof on concept)
 * * Fader
 * * This is an early test version, for testing Ember support
 * * Implementing a Lawo desk for Sisyfos seems pretty straightforward when needed.
-* Studer (not working)
-* * Problems with the Ember support stopped this implementations
+
 * DMXIS (working - proof of concept)
 * * Lightcontroller support.
 * * The way Sisyfos works fits well for controlling light too.
